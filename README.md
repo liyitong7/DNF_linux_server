@@ -131,6 +131,7 @@ yum install -y epel-release git-lfs
 cd /root/DNF_linux_server
 
 git lfs install
+
 git lfs pull
 
 ## 6. 项目根目录下执行安装
